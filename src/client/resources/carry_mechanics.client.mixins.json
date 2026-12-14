@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.skd.carrymechanics.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "AvatarRendererMixin",
+    "EntityRendererMixin",
+    "HumanoidModelMixin",
+    "ItemInHandRendererMixin",
+    "LivingEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
